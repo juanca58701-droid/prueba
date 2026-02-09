@@ -1,0 +1,43 @@
+/* css/styles.css */
+:root{
+  --brand: #0d6efd;      /* azul bootstrap */
+  --soft: #f8f9fa;       /* gris claro */
+}
+
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.hero{
+  background: linear-gradient(135deg, rgba(13,110,253,.10), rgba(25,135,84,.10));
+  border-radius: 18px;
+  padding: 48px 24px;
+}
+
+.section-title{
+  font-weight: 700;
+  letter-spacing: .2px;
+}
+
+.product-card{
+  transition: all .3s ease;
+}
+
+.product-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.12);
+}
+
+.product-card h5{
+  font-size: 1.25rem;
+}
+
+.product-card p{
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+
+footer{
+  background: var(--soft);
+}
